@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Jaising | Performer & Technologist</title>
+    <meta name="description"
+        content="Official portfolio of Dev Jaising - Multi-Instrumentalist, Magician, Snooker Player, and AI Programmer.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GSAP and Lenis -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+</head>
+
+<body class="newspaper-theme">
+    <svg style="display: none;">
+        <filter id="grainy">
+            <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="3" stitchTiles="stitch" />
+            <feColorMatrix type="saturate" values="0" />
+            <feComponentTransfer>
+                <feFuncR type="linear" slope="0.1" />
+                <feFuncG type="linear" slope="0.1" />
+                <feFuncB type="linear" slope="0.1" />
+            </feComponentTransfer>
+        </filter>
+        <filter id="coffee-stain-filter">
+            <feTurbulence type="fractalNoise" baseFrequency="0.01" numOctaves="5" seed="1" />
+            <feDisplacementMap in="SourceGraphic" scale="20" />
+        </filter>
+    </svg>
+
+    <div id="loader">
+        <div class="loader-content">
+            <div class="printing-press">
+                <span class="letter">D</span>
+                <span class="letter">E</span>
+                <span class="letter">V</span>
+                <span class="letter space"> </span>
+                <span class="letter">J</span>
+                <span class="letter">A</span>
+                <span class="letter">I</span>
+                <span class="letter">S</span>
+                <span class="letter">I</span>
+                <span class="letter">N</span>
+                <span class="letter">G</span>
+            </div>
+            <div class="loader-sub">EXTRA! EXTRA! READ ALL ABOUT IT</div>
+        </div>
+    </div>
+
+    <div class="paper-texture"></div>
+    <div class="coffee-stain stain-1"></div>
+    <div class="coffee-stain stain-2"></div>
+
+    <main>
+        <section id="hero">
+            <div class="canvas-container">
+                <canvas id="sequence-canvas"></canvas>
+                <div class="overlay"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-text-wrapper">
+                    <div class="masthead">THE DAILY CHRONICLE</div>
+                    <div class="volume-info">VOL. MMCXXVI ... NO. 001 ... PRICE: ARTISTRY</div>
+                    <h1 class="hero-title">Dev Jaising</h1>
+                    <div class="hero-subtitle">Multi-Instrumentalist • Magician • Snooker Player • AI Programmer</div>
+                </div>
+                <div class="scroll-indicator">
+                    <span>Scroll to explore</span>
+                    <div class="indicator-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about-editorial">
+            <div class="container">
+                <div class="editorial-wrapper">
+                    <h2 class="section-tag center">Lead Editorial</h2>
+                    <h1 class="editorial-title">The Rare Blend: Artist, Athlete, Engineer</h1>
+                    <p class="bio-text centered">
+                        Dev Jaising is a multi-talented performer and technologist blending creativity, precision, and
+                        innovation. A rare blend of artist, athlete, and engineer — someone who performs, competes, and
+                        builds at a professional level. Bringing rhythm, energy, and visionary design to every field
+                        he enters.
+                    </p>
+                    <div class="editorial-footer">Est. 2026 • Exclusive Report</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="music" class="section">
+            <div class="container newspaper-article">
+                <div class="column-layout">
+                    <div class="text-col">
+                        <h2 class="card-title">The Rhythm of Innovation</h2>
+                        <h3 class="byline">A Musical Journey</h3>
+                        <p>Playing multiple instruments including guitar, drums, and cajón, Dev Jaising brings rhythm,
+                            energy, and versatility to every performance. His deep connection with music reflects both
+                            technical skill and artistic expression.</p>
+                        <p>Whether in a studio or on stage, the pulse of creativity remains constant.</p>
+                    </div>
+                    <div class="img-col">
+                        <figure class="paper-photo">
+                            <img src="images/music.jpg" alt="Dev Jaising Musician">
+                            <figcaption>Fig. 1 — Dev Jaising performing live.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="magic" class="section">
+            <div class="container newspaper-article">
+                <div class="column-layout reverse">
+                    <div class="img-col">
+                        <figure class="paper-photo">
+                            <img src="images/magic.jpg" alt="Dev Jaising Magician">
+                            <figcaption>Fig. 2 — Mastering the sleight of hand.</figcaption>
+                        </figure>
+                    </div>
+                    <div class="text-col">
+                        <h2 class="card-title">The Art of Deception</h2>
+                        <h3 class="byline">Magic and Psychology</h3>
+                        <p>Beyond music, Dev is a skilled card magician who captivates audiences with mind-bending
+                            sleight of hand, psychology, and performance artistry. Every trick is crafted to create
+                            unforgettable moments of surprise and wonder.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="snooker" class="section">
+            <div class="container newspaper-article">
+                <div class="column-layout">
+                    <div class="text-col">
+                        <h2 class="card-title">Precision Under Pressure</h2>
+                        <h3 class="byline">Professional Snooker</h3>
+                        <p>As a professional snooker player, Dev combines focus, strategy, and precision under pressure
+                            — mastering angles, control, and mental discipline at a competitive level.</p>
+                    </div>
+                    <div class="img-col">
+                        <figure class="paper-photo">
+                            <img src="images/snooker.jpg" alt="Dev Jaising Snooker">
+                            <figcaption>Fig. 3 — Strategic focus at the table.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tech" class="section">
+            <div class="container newspaper-article">
+                <div class="column-layout reverse">
+                    <div class="img-col">
+                        <figure class="paper-photo">
+                            <img src="images/tech.jpg" alt="Dev Jaising AI">
+                            <figcaption>Fig. 4 — Engineering the future.</figcaption>
+                        </figure>
+                    </div>
+                    <div class="text-col">
+                        <h2 class="card-title">Creative Intelligence</h2>
+                        <h3 class="byline">AI Programming</h3>
+                        <p>In the world of technology, Dev is an AI programmer who builds intelligent systems that solve
+                            real-world problems. He merges creativity with code, developing innovative solutions that
+                            reflect both analytical thinking and visionary design.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <p>&copy; 2026 Dev Jaising. All rights reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+</body>
+
+</html>
